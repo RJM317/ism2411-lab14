@@ -59,3 +59,6 @@ print(df.duplicated().sum())
 df = df.drop_duplicates()
 
 print(df.shape)
+
+# --- Exercise 6 ---
+print(df.describe())
