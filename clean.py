@@ -1,3 +1,9 @@
+# Reflection Questions:
+# 1.) For me, filling missing values feels the mos ambiguous because it introduces estimated data into the datset. Before making that call on real data I would want to know why the values were missing.
+# 2.) I think so, I explained both what I changed along with why I made that decision so someone without the data set should be able to comprehend it.
+# 3.) The most suprising thing for me was finding the max value of quantity sold to be 9999. As compared to the rest of the dataset it was obviously out of place and needed to be fixed.
+
+
 # --- Exercise 1 ---
 import pandas as pd
 
