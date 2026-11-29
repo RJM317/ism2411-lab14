@@ -62,3 +62,12 @@ print(df.shape)
 
 # --- Exercise 6 ---
 print(df.describe())
+
+# Quantity sold has a max value of 9999 which is alot larger than normal sales.
+# Revenue has negative values which are likely returns or refunds where the money was returned to the customers.
+
+# The negative values have a legitimate business explanation so that will be kept but the max 9999 value is most certainly an error and will be fixed.
+
+df = df[df["quantity_sold"] != 9999]
+
+print(df.shape)
